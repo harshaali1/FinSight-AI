@@ -1,14 +1,4 @@
-![alt text](image.png)---
-title: FinSight AI - Financial Recommendations
-emoji: 🎯
-colorFrom: blue
-colorTo: green
-sdk: streamlit
-sdk_version: 1.30.0
-app_file: app.py
-pinned: false
-license: mit
----
+
 
 # 🚀 FinSight AI - Semantic Financial Content Recommendation System
 
