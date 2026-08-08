@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Data
+data/chroma_db/
+*.db
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files
+*.pkl
+*.h5
+*.model
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Documentation exports
+*.pdf
+*.docx
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Extra markdown files (cleanup)
+ANALYSIS_COMPLETE.txt
+BUG_FIXED.md
+COMMANDS.md
+COMPLETION_SUMMARY.md
+DATA_AND_NEWS_FIXED.md
+DEVELOPMENT_NOTES.md
+EXECUTIVE_SUMMARY.md
+FIXES_APPLIED.md
+MVP_BRUTAL_TRUTH.md
+PROJECT_ANALYSIS.md
+PROJECT_COMPLETION_STATUS.md
+QUICK_START.md
+SIMILARITY_FIXED.md
+STUDENT_README.md
+TODO.md
+TRANSFORMATION_COMPLETE.md
+TRENDING_FIXED.md
+WHAT_TO_COMPLETE.md

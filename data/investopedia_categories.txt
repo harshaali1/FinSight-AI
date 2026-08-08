@@ -1,0 +1,19 @@
+# Investopedia Categories for FinSight AI
+# Format: Category Name | URL
+# Lines starting with # are comments
+
+Investing | https://www.investopedia.com/investing-4427685
+Markets | https://www.investopedia.com/markets-4689752
+Personal Finance | https://www.investopedia.com/personal-finance-4427760
+Trading | https://www.investopedia.com/trading-4427765
+Financial Terms | https://www.investopedia.com/financial-term-dictionary-4769738
+Economics | https://www.investopedia.com/economics-4427754
+Banking | https://www.investopedia.com/banking-4427754
+Cryptocurrency | https://www.investopedia.com/cryptocurrency-4427699
+Retirement | https://www.investopedia.com/retirement-planning-4427750
+Taxes | https://www.investopedia.com/taxes-4427724
+Insurance | https://www.investopedia.com/insurance-4427716
+Real Estate | https://www.investopedia.com/real-estate-4427763
+Corporate Finance | https://www.investopedia.com/corporate-finance-and-accounting-4427752
+Wealth Management | https://www.investopedia.com/wealth-management-4689754
+Financial Ratios | https://www.investopedia.com/financial-ratios-4689817

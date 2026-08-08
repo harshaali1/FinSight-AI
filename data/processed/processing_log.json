@@ -1,0 +1,25 @@
+{
+  "processing_info": {
+    "total_articles": 5,
+    "processing_date": "2025-10-17",
+    "avg_word_count": 58.2,
+    "categories": {
+      "Investment Strategy": 2,
+      "Investment Theory": 1,
+      "Risk Management": 1,
+      "Alternative Investments": 1
+    }
+  },
+  "articles_processed": [
+    "article_1",
+    "article_2", 
+    "article_3",
+    "article_4",
+    "article_5"
+  ],
+  "embedding_stats": {
+    "model_used": "all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "notes": "Embeddings stored in ChromaDB vector database"
+  }
+}
